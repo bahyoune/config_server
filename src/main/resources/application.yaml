@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: config-server
+
+  profiles:
+    active: native
+
+
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: file:/config-repo
+
+  #cloud:
+  #  config:
+  #    server:
+  #      git:
+  #        uri: file:///${user.home}/Project_stock_management/Microservice/configRepo
+  #        clone-one-start: true
+
+
+server:
+  port: 8888
+
