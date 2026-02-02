@@ -1,5 +1,10 @@
 # ----------- BUILD IMAGE -----------
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:21-jdk
+
+# Install git (REQUIRED for Spring Cloud Config)
+RUN apt-get update \
+ && apt-get install -y git \
+ && rm -rf /var/lib/apt/lists/*
 
 # Create app directory
 WORKDIR /app
