@@ -279,7 +279,7 @@ Build Docker image:
 
 ```
 
-docker build -t config-server:v3 .
+docker build -t config-server:3.0 .
 
 ```
 
@@ -287,7 +287,7 @@ Run container:
 
 ```
 
-docker run -p 8888:8888 config-server:v3
+docker run -p 8888:8888 config-server:3.0
 
 ```
 
@@ -316,6 +316,7 @@ docker run -p 8888:8888 config-server:v3
 # Author
 
 **Bah Youne**
+
 Founder & Backend / Full Stack Java Developer
 
 * GitHub: [http://github.com/bahyoune]
