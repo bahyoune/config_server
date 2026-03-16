@@ -10,9 +10,9 @@
 	</parent>
 	<groupId>com.microtest</groupId>
 	<artifactId>ServerProject</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>3.0.1-SNAPSHOT</version>
 	<name>ServerProject</name>
-	<description>Application for the server config form my microservice</description>
+	<description>Application for the server config form the microservice</description>
 	<url/>
 	<licenses>
 		<license/>

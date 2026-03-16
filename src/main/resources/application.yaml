@@ -1,8 +1,10 @@
 spring:
   application:
     name: config-server
+#  profiles:
+#    active: native
 
-
+  # to fetch data in External Repo
   cloud:
     config:
       server:
@@ -19,19 +21,18 @@ spring:
 #        native:
 #          search-locations: file:/config-repo
 
-# to fetch data in local via IDE
+  # to fetch data in local via IDE
 #  cloud:
 #    config:
 #      server:
-#        git:
-#          uri: file:///${user.home}/Project_stock_management/Microservice/configRepo
-#          clone-one-start: true
+#        native:
+#          search-locations: file:///${user.home}/Project_stock_management/Microservice/configRepo
 
 
-logging:
-  level:
-    org.springframework.cloud.config.server: DEBUG
-    org.eclipse.jgit: DEBUG
+#logging:
+#  level:
+#    org.springframework.cloud.config.server: DEBUG
+#    org.eclipse.jgit: DEBUG
 
 server:
   port: 8888
